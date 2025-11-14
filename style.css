@@ -1,0 +1,67 @@
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+color: #ffddbb;
+}
+
+
+#bgVideo {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+z-index: -1;
+}
+
+
+.title {
+font-size: 42px;
+color: #ff4500;
+text-shadow: 0 0 20px #ff6600;
+margin-top: 10px;
+}
+
+
+#frogImg {
+width: 350px;
+margin-top: 5px;
+}
+
+
+#teethContainer {
+position: absolute;
+top: 455px;
+left: 50%;
+transform: translateX(-50%);
+width: 260px;
+height: 160px;
+display: grid;
+grid-template-columns: repeat(6, 1fr);
+gap: 10px;
+}
+
+
+.tooth {
+width: 32px;
+height: 32px;
+background: white;
+border-radius: 6px;
+cursor: pointer;
+transition: 0.2s;
+box-shadow: 0 0 10px #ff9900;
+}
+
+
+#restartBtn {
+margin-top: 20px;
+padding: 12px 25px;
+background: #ff3b00;
+color: #fff;
+border: none;
+border-radius: 10px;
+font-size: 22px;
+cursor: pointer;
+box-shadow: 0 0 18px #ff3300;
+}
